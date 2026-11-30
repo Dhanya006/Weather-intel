@@ -1,0 +1,28 @@
+Model,Accuracy,Precision,Recall,F1 Score,ROC AUC,Brier Score,Target,Configuration,Parameters,MAE,RMSE,R2 Score
+Random Forest,0.8345205479452055,0.8179696616102684,0.8276269185360094,0.8227699530516432,0.9045421951166513,0.12386686172787344,rain_tomorrow,1,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_leaf': 3}",,,
+Random Forest,0.8328767123287671,0.818075117370892,0.8229043683589138,0.8204826368452031,0.905831480287699,0.12333002773899213,rain_tomorrow,2,"{'n_estimators': 150, 'max_depth': 20, 'min_samples_leaf': 2}",,,
+Random Forest,0.827945205479452,0.810244470314319,0.8217237308146399,0.8159437280187574,0.9053304940086868,0.12371194949563566,rain_tomorrow,3,"{'n_estimators': 150, 'max_depth': 15, 'min_samples_leaf': 5}",,,
+XGBoost,0.8284931506849315,0.8126463700234192,0.8193624557260921,0.8159905937683716,0.9057264542484844,0.12288383107206546,rain_tomorrow,1,"{'n_estimators': 300, 'max_depth': 3, 'learning_rate': 0.05}",,,
+XGBoost,0.8257534246575342,0.8064889918887601,0.8217237308146399,0.8140350877192982,0.9066946253226231,0.12253470007861292,rain_tomorrow,2,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.03}",,,
+XGBoost,0.8273972602739726,0.8093023255813954,0.8217237308146399,0.8154657293497364,0.9037249235241426,0.12459668942247024,rain_tomorrow,3,"{'n_estimators': 150, 'max_depth': 7, 'learning_rate': 0.05}",,,
+Random Forest,,,,,,,rainfall_tomorrow,1,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_leaf': 3}",4.029039937178298,7.927116141781044,0.4378728197596363
+Random Forest,,,,,,,rainfall_tomorrow,2,"{'n_estimators': 150, 'max_depth': 20, 'min_samples_leaf': 2}",4.143588732494096,8.099253001020738,0.4131946379654845
+Random Forest,,,,,,,rainfall_tomorrow,3,"{'n_estimators': 150, 'max_depth': 15, 'min_samples_leaf': 5}",4.006941367451145,7.781856277497953,0.4582853835019991
+Random Forest,,,,,,,temp_min_tomorrow,1,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_leaf': 3}",0.6310344967472358,0.8811405595558867,0.9458627638824886
+Random Forest,,,,,,,temp_min_tomorrow,2,"{'n_estimators': 150, 'max_depth': 20, 'min_samples_leaf': 2}",0.6248794181426401,0.8755756343920662,0.9465444220266039
+Random Forest,,,,,,,temp_min_tomorrow,3,"{'n_estimators': 150, 'max_depth': 15, 'min_samples_leaf': 5}",0.6191020430215727,0.8715853678898928,0.9470305387079853
+Random Forest,,,,,,,temp_max_tomorrow,1,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_leaf': 3}",0.9728818774176934,1.3625015751263654,0.8695843293300514
+Random Forest,,,,,,,temp_max_tomorrow,2,"{'n_estimators': 150, 'max_depth': 20, 'min_samples_leaf': 2}",0.9814028892944083,1.362851530215289,0.8695173268550874
+Random Forest,,,,,,,temp_max_tomorrow,3,"{'n_estimators': 150, 'max_depth': 15, 'min_samples_leaf': 5}",0.9758800027340919,1.3559567618407469,0.8708342305608445
+Random Forest,,,,,,,humidity_tomorrow,1,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_leaf': 3}",3.374174231231433,4.724324255493721,0.8573452175491965
+Random Forest,,,,,,,humidity_tomorrow,2,"{'n_estimators': 150, 'max_depth': 20, 'min_samples_leaf': 2}",3.3542364749427858,4.704407181732801,0.8585455063043275
+Random Forest,,,,,,,humidity_tomorrow,3,"{'n_estimators': 150, 'max_depth': 15, 'min_samples_leaf': 5}",3.355340148549958,4.698367845409179,0.8589084608173466
+Random Forest,,,,,,,wind_speed_tomorrow,1,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_leaf': 3}",1.7673818791555527,2.4293604155854043,0.6264711392796636
+Random Forest,,,,,,,wind_speed_tomorrow,2,"{'n_estimators': 150, 'max_depth': 20, 'min_samples_leaf': 2}",1.7656499479261492,2.430159193221189,0.6262254651095873
+Random Forest,,,,,,,wind_speed_tomorrow,3,"{'n_estimators': 150, 'max_depth': 15, 'min_samples_leaf': 5}",1.756627562100392,2.420694019940339,0.6291314072567015
+XGBoost,,,,,,,rainfall_tomorrow,1,"{'n_estimators': 300, 'max_depth': 3, 'learning_rate': 0.05}",3.9598782062530518,7.75688603795746,0.46175628900527954
+XGBoost,,,,,,,rainfall_tomorrow,2,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.03}",3.930201768875122,7.709219666807643,0.46835100650787354
+XGBoost,,,,,,,rainfall_tomorrow,3,"{'n_estimators': 150, 'max_depth': 7, 'learning_rate': 0.05}",3.974959135055542,7.88838995070631,0.443351686000824
+XGBoost,,,,,,,wind_speed_tomorrow,1,"{'n_estimators': 300, 'max_depth': 3, 'learning_rate': 0.05}",1.737694501876831,2.3883950797504836,0.6389622688293457
+XGBoost,,,,,,,wind_speed_tomorrow,2,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.03}",1.728954553604126,2.3840730928442455,0.6402677297592163
+XGBoost,,,,,,,wind_speed_tomorrow,3,"{'n_estimators': 150, 'max_depth': 7, 'learning_rate': 0.05}",1.7295100688934326,2.3957939365851915,0.6367219090461731

@@ -1,0 +1,8 @@
+Test,Status,Execution Time (s),Error
+Normal workflow,PASSED,10.645,
+Automatic retry,PASSED,7.986,
+Persistent API failure,PASSED,6.646,
+Internal ML failure,PASSED,5.94,
+Future-date execution,PASSED,3.713,
+Invalid date validation,PASSED,0.013,
+AI explanation fallback,PASSED,1.342,
