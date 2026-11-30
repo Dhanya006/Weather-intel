@@ -1,1 +1,1 @@
-# Weather-intel
+An agentic weather intelligence platform combining 12 machine learning models, 438K+ historical weather records, multi-model forecast comparison, automated failure recovery, interactive analytics, and intelligent travel recommendations. Powered by LangGraph, XGBoost, Random Forest, Groq, and Streamlit.
